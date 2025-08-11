@@ -1,0 +1,62 @@
+:root {
+  --bg: #0b1020;
+  --bg-elev: #0f1530;
+  --card: #111936;
+  --muted: #a5b4fc;
+  --brand: #7c83ff;
+  --brand-2: #48c6ef;
+  --text: #e6eaff;
+  --text-soft: #c7cdfa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a {
+  color: var(--brand);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--brand-2);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
+/* Top scroll progress bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100vw;
+  transform-origin: 0 0;
+  background: linear-gradient(90deg, var(--brand), var(--brand-2));
+  z-index: 40;
+}
